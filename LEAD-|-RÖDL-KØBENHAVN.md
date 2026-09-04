@@ -1,0 +1,1 @@
+Selecting a law firm is an important decision, particularly when the legal matter could affect your business, finances, property, family, or future plans. Taking time to compare qualifications, services, communication practices, [Lead Roedl](https://lead-roedl.dk/) and fees can help you identify a firm that is appropriate for your circumstances. https://lead-roedl.dk/
