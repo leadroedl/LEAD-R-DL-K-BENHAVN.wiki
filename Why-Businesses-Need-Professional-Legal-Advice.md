@@ -1,0 +1,1 @@
+Every business operates within a legal framework. Depending on the type of business and its activities, this may include commercial regulations, [Lead Roedl](https://lead-roedl.dk/) employment law, contractual obligations, and regulatory requirements.
